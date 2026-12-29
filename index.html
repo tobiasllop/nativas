@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nativas Val · Tortas y cookies por encargue</title>
+<meta name="description" content="Tortas y cookies por encargue. Elegí del catálogo y pedí por WhatsApp. También hacemos mesas dulces para eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rojo:#B8281A; --coral:#E5654A; --rosa:#F4B8A6; --crema:#FBF0E4; --vino:#3A1511; --papel:#FFF8F1;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--crema);color:var(--vino);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--rojo);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:.01em}
+.btn{display:inline-block;font:500 .95rem var(--sans);padding:14px 26px;border-radius:999px;border:1.5px solid var(--vino);text-decoration:none;cursor:pointer;background:transparent;color:var(--vino);transition:background .2s,color .2s;text-align:center}
+.btn:hover{background:var(--vino);color:var(--crema)}
+.btn.fill{background:var(--rojo);border-color:var(--rojo);color:var(--crema)}
+.btn.fill:hover{background:var(--vino);border-color:var(--vino)}
+section{padding:100px 0}
+.intro{max-width:56ch;margin-top:18px;font-size:1.05rem;opacity:.85}
+
+/* nav */
+nav{position:absolute;inset:0 0 auto 0;z-index:5;padding:22px 0;color:#FFF3E6}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:var(--serif);font-size:1.7rem;letter-spacing:.28em;text-decoration:none;font-weight:400}
+nav ul{display:flex;gap:28px;list-style:none;padding:0;font-size:.95rem}
+nav a{text-decoration:none}
+nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
+.nav-cta{border-color:#FFF3E6;color:#FFF3E6;padding:10px 20px}
+.nav-cta:hover{background:#FFF3E6;color:var(--rojo)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden;background:var(--rojo);color:#FFF3E6;padding:120px 0 80px}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.9;animation:drift 18s ease-in-out infinite alternate}
+.b1{width:60vmax;height:60vmax;background:var(--coral);left:-15vmax;top:-10vmax}
+.b2{width:42vmax;height:42vmax;background:var(--rosa);right:-8vmax;top:10vmax;animation-delay:-6s}
+.b3{width:34vmax;height:34vmax;background:#FFE9D2;left:30%;bottom:-18vmax;animation-delay:-11s}
+@keyframes drift{to{transform:translate(6vmax,-4vmax) scale(1.12)}}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(3.4rem,13vw,9.5rem);letter-spacing:.2em;padding-left:.2em}
+.hero p.lead{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.4rem,3vw,2rem);margin:18px auto 40px;max-width:28ch}
+.hero .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero .btn{border-color:#FFF3E6;color:#FFF3E6}
+.hero .btn:hover{background:#FFF3E6;color:var(--rojo)}
+.hero .btn.fill{background:#FFF3E6;color:var(--rojo)}
+.hero .btn.fill:hover{background:var(--vino);color:#FFF3E6;border-color:var(--vino)}
+
+/* catálogo */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:36px 0 40px}
+.tab{font:500 .95rem var(--sans);padding:11px 22px;border-radius:999px;border:1.5px solid var(--vino);background:transparent;color:var(--vino);cursor:pointer;transition:.2s}
+.tab[aria-selected="true"]{background:var(--vino);color:var(--crema)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px}
+.item{background:var(--papel);border-radius:24px 24px 8px 8px;overflow:hidden;display:flex;flex-direction:column;animation:in .4s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.ph{aspect-ratio:4/5;position:relative;overflow:hidden;background:var(--rosa)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph i{position:absolute;border-radius:50%;filter:blur(30px)}
+.ph i:nth-child(1){width:75%;height:75%;background:#FFE9D2;left:-10%;top:-15%;opacity:.8}
+.ph i:nth-child(2){width:70%;height:70%;background:var(--rojo);right:-20%;bottom:-20%;opacity:.5}
+.v1{background:var(--rosa)}.v2{background:var(--coral)}.v3{background:#EE8F76}
+.body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.item h3{font-size:1.65rem;font-weight:400}
+.item p{font-size:.93rem;opacity:.8}
+.meta{font-size:.84rem;opacity:.65}
+.item .btn{margin-top:auto;padding:11px 18px;font-size:.9rem}
+.item .body .btn{margin-top:12px}
+.nota{margin-top:36px;font-family:var(--serif);font-style:italic;font-size:1.4rem;max-width:44ch}
+
+/* cómo pedir */
+.pedir{background:var(--vino);color:var(--crema)}
+.pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:40px;margin-top:52px;list-style:none;padding:0;counter-reset:p}
+.pasos li{counter-increment:p;border-top:1px solid rgba(251,240,228,.35);padding-top:22px}
+.pasos li::before{content:counter(p);font-family:var(--serif);font-size:3.4rem;color:var(--rosa);line-height:1;display:block;margin-bottom:12px}
+.pasos h3{font-size:1.7rem;font-weight:400;margin-bottom:6px}
+.pasos p{opacity:.8;font-size:.97rem}
+
+/* formulario */
+.form{background:linear-gradient(160deg,var(--rosa),#F9D3C4 55%,var(--crema))}
+.card{background:var(--papel);border-radius:28px;padding:36px 32px;max-width:620px;margin-top:44px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+label{display:block;font-size:.85rem;font-weight:500;margin:16px 0 6px}
+input,select{width:100%;font:inherit;font-size:.97rem;padding:12px 14px;border-radius:12px;border:1.5px solid #E3CFC0;background:#fff;color:var(--vino)}
+.card .btn{width:100%;margin-top:26px}
+.err{color:var(--rojo);font-size:.85rem;min-height:1.2em;margin-top:10px}
+
+/* mesas dulces */
+.mesas{background:var(--papel)}
+.mesas .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.mesas h2{font-size:clamp(2rem,4vw,3rem)}
+.mesas ul{list-style:none;padding:0;margin:22px 0 28px;display:grid;gap:8px}
+.mesas li{padding-left:22px;position:relative}
+.mesas li::before{content:"";position:absolute;left:0;top:.8em;width:10px;height:1.5px;background:var(--rojo)}
+.mesas-art{aspect-ratio:5/4;border-radius:200px 200px 16px 16px;position:relative;overflow:hidden;background:var(--coral)}
+.mesas-art i{position:absolute;border-radius:50%;filter:blur(36px)}
+.mesas-art i:nth-child(1){width:70%;height:80%;background:#FFE9D2;left:-10%;top:-20%;opacity:.8}
+.mesas-art i:nth-child(2){width:70%;height:80%;background:var(--rojo);right:-15%;bottom:-30%;opacity:.7}
+
+footer{background:var(--rojo);color:#FFF3E6;padding:64px 0 40px;text-align:center}
+footer .logo{font-size:2.2rem;display:block;margin-bottom:14px}
+footer p{opacity:.85;font-size:.95rem}
+footer .links{display:flex;gap:24px;justify-content:center;margin:22px 0 28px;flex-wrap:wrap}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:9;background:#1FA855;color:#fff;border-radius:999px;padding:13px 20px;font:500 .93rem var(--sans);text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+
+@media(max-width:760px){nav ul{display:none}section{padding:76px 0}.mesas .wrap{grid-template-columns:1fr;gap:36px}.cols{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:16px}.body{padding:16px}.item h3{font-size:1.35rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">NATIVAS</a>
+    <ul>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#como-pedir">Cómo pedir</a></li>
+      <li><a href="#mesas-dulces">Mesas dulces</a></li>
+    </ul>
+    <a class="btn nav-cta" data-wa="Hola Val! Quiero hacer un pedido." href="#">Pedí por WhatsApp</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap">
+    <h1>NATIVAS</h1>
+    <p class="lead">Pastelería para vos y tus eventos</p>
+    <div class="btns">
+      <a class="btn fill" href="#catalogo">Ver el catálogo</a>
+      <a class="btn" data-wa="Hola Val! Quiero hacer un pedido." href="#">Hacer mi pedido</a>
+    </div>
+  </div>
+</header>
+
+<section id="catalogo">
+  <div class="wrap">
+    <h2>Catálogo</h2>
+    <p class="intro">Elegí lo que te gusta y pedilo por WhatsApp. Todo se hace por encargue, así que llega fresco a tu mesa.</p>
+    <div class="tabs" role="tablist" aria-label="Categorías"></div>
+    <div class="grid" id="items" role="tabpanel"></div>
+    <p class="nota">¿Tenés otra idea en mente? Contanos y la hacemos.</p>
+  </div>
+</section>
+
+<section class="pedir" id="como-pedir">
+  <div class="wrap">
+    <h2>Cómo pedir</h2>
+    <ol class="pasos">
+      <li><h3>Elegí</h3><p>Mirá el catálogo y quedate con lo que más te guste, o contanos tu idea.</p></li>
+      <li><h3>Escribinos</h3><p>Mandanos por WhatsApp qué querés, para cuántas personas y para qué fecha.</p></li>
+      <li><h3>Confirmamos</h3><p>Te pasamos el precio y la disponibilidad, y reservamos tu fecha.</p></li>
+      <li><h3>Retirá o recibí</h3><p>Te la dejamos lista el día acordado, con el mejor cuidado.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="form" id="pedido">
+  <div class="wrap">
+    <h2>Armá tu pedido</h2>
+    <p class="intro">Completá los datos y te llega todo ordenado por WhatsApp.</p>
+    <div class="card">
+      <label for="f-tipo">¿Qué querés encargar?</label>
+      <select id="f-tipo"><option>Torta</option><option>Cookies</option><option>Torta y cookies</option><option>Otra cosa</option></select>
+      <label for="f-det">Sabor o idea</label>
+      <input id="f-det" placeholder="Ej: chocotorta, torta con decoración de flores">
+      <div class="cols">
+        <div><label for="f-cant">Porciones o cantidad</label><input id="f-cant" placeholder="Ej: 12 porciones"></div>
+        <div><label for="f-fecha">Fecha que la necesitás</label><input id="f-fecha" type="date"></div>
+      </div>
+      <label for="f-ent">¿Retiro o envío?</label>
+      <select id="f-ent"><option>Retiro</option><option>Envío</option><option>Todavía no sé</option></select>
+      <div class="err" id="f-err" role="alert"></div>
+      <button class="btn fill" id="f-send" type="button">Enviar pedido por WhatsApp</button>
+    </div>
+  </div>
+</section>
+
+<section class="mesas" id="mesas-dulces">
+  <div class="wrap">
+    <div>
+      <h2>También armamos mesas dulces</h2>
+      <p class="intro">Para casamientos, cumpleaños y eventos de empresa, preparamos mesas dulces a medida. Cada una se diseña según tu evento y la cantidad de invitados.</p>
+      <ul>
+        <li>Casamientos y 15 años</li>
+        <li>Cumpleaños y bautismos</li>
+        <li>Eventos de empresa</li>
+      </ul>
+      <a class="btn fill" data-wa="Hola Val! Quiero consultar por una mesa dulce para un evento." href="#">Consultar por una mesa dulce</a>
+    </div>
+    <div class="mesas-art" aria-hidden="true"><i></i><i></i></div>
+  </div>
+</section>
+
+<footer>
+  <a class="logo" href="#">NATIVAS</a>
+  <p>Tortas, cookies y mesas dulces · Buenos Aires</p>
+  <div class="links">
+    <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    <a data-wa="Hola Val! Quiero hacer un pedido." href="#">WhatsApp</a>
+    <a href="mailto:hola@nativasval.com">hola@nativasval.com</a>
+  </div>
+  <p style="font-size:.8rem;opacity:.6">© 2026 Nativas Val</p>
+</footer>
+
+<a class="wa-float" data-wa="Hola Val! Quiero hacer un pedido." href="#" aria-label="Pedí por WhatsApp">Pedí por WhatsApp</a>
+
+<script>
+/* ====== CONFIGURACIÓN ====== */
+const WHATSAPP = "5491157045647";   // código país + área + número, sin + ni espacios
+
+/* ====== CATÁLOGO ======
+   Para cada producto: name, desc, info (porciones/tamaño) e img.
+   Cuando tengas las fotos, ponelas en la carpeta /img y completá img: "img/archivo.jpg" */
+const CATALOGO = {
+  "Tortas": [
+    {name:"Chocotorta", desc:"Clásica, con dulce de leche, queso crema y chocolinas.", info:"10 a 12 porciones", img:""},
+    {name:"Torta Oreo", desc:"Bizcochuelo de chocolate, crema y trocitos de Oreo.", info:"10 a 12 porciones", img:""},
+    {name:"Rogel", desc:"Capas crocantes de masa con dulce de leche y merengue.", info:"12 porciones", img:""},
+    {name:"Red Velvet", desc:"Bizcochuelo rojo con frosting de queso crema.", info:"10 a 12 porciones", img:""},
+    {name:"Cheesecake de frutos rojos", desc:"Base crocante, queso crema y salsa de frutos rojos.", info:"8 a 10 porciones", img:""},
+    {name:"Torta de cumpleaños decorada", desc:"A tu gusto: elegís relleno, cobertura y decoración.", info:"Consultar tamaños", img:""},
+    {name:"Torta temática", desc:"Diseñada a medida según el tema de tu festejo.", info:"Consultar tamaños", img:""},
+    {name:"Torta de casamiento", desc:"De uno o más pisos, con el diseño que imaginás.", info:"A pedido", img:""}
+  ],
+  "Cookies": [
+    {name:"Cookies clásicas", desc:"Con chips de chocolate, bien tiernas por dentro.", info:"Box x6 o x12", img:""},
+    {name:"Cookies rellenas", desc:"Rellenas de dulce de leche o de chocolate.", info:"Box x6 o x12", img:""},
+    {name:"Cookies red velvet", desc:"Con chips de chocolate blanco.", info:"Box x6 o x12", img:""},
+    {name:"Cookies decoradas", desc:"Con diseño a medida para cumpleaños y eventos.", info:"A pedido", img:""},
+    {name:"Box de regalo", desc:"Una selección de cookies lista para regalar.", info:"Consultar", img:""}
+  ]
+};
+
+const wa = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; });
+
+const tabs = document.querySelector(".tabs"), grid = document.getElementById("items");
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function render(cat){
+  tabs.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t.textContent === cat));
+  const list = cat === "Todo" ? Object.values(CATALOGO).flat() : CATALOGO[cat];
+  grid.innerHTML = list.map((p,i) => `
+    <article class="item">
+      <div class="ph v${i%3+1}">${p.img ? `<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">` : "<i></i><i></i>"}</div>
+      <div class="body">
+        <h3>${esc(p.name)}</h3>
+        <p>${esc(p.desc)}</p>
+        <div class="meta">${esc(p.info)}</div>
+        <a class="btn" target="_blank" rel="noopener" href="${wa(`Hola Val! Quiero encargar: ${p.name}. ¿Tenés disponibilidad?`)}">Pedir por WhatsApp</a>
+      </div>
+    </article>`).join("");
+}
+["Todo", ...Object.keys(CATALOGO)].forEach(c => {
+  const b = document.createElement("button");
+  b.className = "tab"; b.type = "button"; b.setAttribute("role","tab"); b.textContent = c;
+  b.onclick = () => render(c); tabs.appendChild(b);
+});
+render("Todo");
+
+/* Formulario de pedido */
+const fecha = document.getElementById("f-fecha");
+fecha.min = new Date(Date.now() - new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById("f-send").onclick = () => {
+  const v = id => document.getElementById(id).value.trim();
+  const err = document.getElementById("f-err");
+  if(!v("f-cant") || !v("f-fecha")){ err.textContent = "Indicá la cantidad y la fecha que la necesitás."; return; }
+  err.textContent = "";
+  const det = v("f-det") ? ` (${v("f-det")})` : "";
+  const f = v("f-fecha").split("-").reverse().join("/");
+  window.open(wa(`Hola Val! Quiero encargar: ${v("f-tipo")}${det}. Cantidad: ${v("f-cant")}. Para el ${f}. ${v("f-ent")}.`), "_blank", "noopener");
+};
+</script>
+</body>
+</html>
