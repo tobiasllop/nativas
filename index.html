@@ -203,9 +203,8 @@ footer .links{display:flex;gap:24px;justify-content:center;margin:22px 0 28px;fl
   <a class="logo" href="#">NATIVAS</a>
   <p>Tortas, cookies y mesas dulces · Buenos Aires</p>
   <div class="links">
-    <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.instagram.com/nativas_val/" target="_blank" rel="noopener">Instagram</a>
     <a data-wa="Hola Val! Quiero hacer un pedido." href="#">WhatsApp</a>
-    <a href="mailto:hola@nativasval.com">hola@nativasval.com</a>
   </div>
   <p style="font-size:.8rem;opacity:.6">© 2026 Nativas Val</p>
 </footer>
@@ -216,26 +215,22 @@ footer .links{display:flex;gap:24px;justify-content:center;margin:22px 0 28px;fl
 /* ====== CONFIGURACIÓN ====== */
 const WHATSAPP = "5491157045647";   // código país + área + número, sin + ni espacios
 
-/* ====== CATÁLOGO ======
+/* ====== CATÁLOGO (fotos en la carpeta img) ======
    Para cada producto: name, desc, info (porciones/tamaño) e img.
    Cuando tengas las fotos, ponelas en la carpeta /img y completá img: "img/archivo.jpg" */
 const CATALOGO = {
   "Tortas": [
-    {name:"Chocotorta", desc:"Clásica, con dulce de leche, queso crema y chocolinas.", info:"10 a 12 porciones", img:""},
-    {name:"Torta Oreo", desc:"Bizcochuelo de chocolate, crema y trocitos de Oreo.", info:"10 a 12 porciones", img:""},
-    {name:"Rogel", desc:"Capas crocantes de masa con dulce de leche y merengue.", info:"12 porciones", img:""},
-    {name:"Red Velvet", desc:"Bizcochuelo rojo con frosting de queso crema.", info:"10 a 12 porciones", img:""},
-    {name:"Cheesecake de frutos rojos", desc:"Base crocante, queso crema y salsa de frutos rojos.", info:"8 a 10 porciones", img:""},
-    {name:"Torta de cumpleaños decorada", desc:"A tu gusto: elegís relleno, cobertura y decoración.", info:"Consultar tamaños", img:""},
-    {name:"Torta temática", desc:"Diseñada a medida según el tema de tu festejo.", info:"Consultar tamaños", img:""},
-    {name:"Torta de casamiento", desc:"De uno o más pisos, con el diseño que imaginás.", info:"A pedido", img:""}
+    {name:"Chocotorta", desc:"Nuestra versión de la clásica: dulce de leche, chocolate y mucha crema.", info:"Consultar tamaños", img:"img/chocotorta.jpg"},
+    {name:"Torta Matilda", desc:"Capas húmedas de chocolate cubiertas con ganache.", info:"Consultar tamaños", img:"img/torta-matilda.jpg"},
+    {name:"Red Velvet", desc:"Bizcochuelo rojo con frosting de queso crema y migas de la misma torta.", info:"Consultar tamaños", img:"img/red-velvet.jpg"},
+    {name:"Carrot Cake", desc:"Bizcochuelo de zanahoria con frosting de queso crema y nueces.", info:"Consultar tamaños", img:"img/carrot-cake.jpg"},
+    {name:"Marquise de Chocolate", desc:"Chocolate intenso con dulce de leche, crema y frambuesas.", info:"Consultar tamaños", img:"img/marquise-de-chocolate.jpg"},
+    {name:"Brownie Nativa", desc:"Brownie con dulce de leche, crema y frutos rojos.", info:"Consultar tamaños", img:"img/brownie-nativa.jpg"},
+    {name:"Cheesecake", desc:"Base crocante, crema suave de queso y salsa de frutos rojos.", info:"Consultar tamaños", img:"img/cheesecake.jpg"},
+    {name:"Tarta de Frutilla", desc:"Masa crocante, crema y frutillas frescas con pistachos.", info:"Consultar tamaños", img:"img/tarta-de-frutilla.jpg"}
   ],
   "Cookies": [
-    {name:"Cookies clásicas", desc:"Con chips de chocolate, bien tiernas por dentro.", info:"Box x6 o x12", img:""},
-    {name:"Cookies rellenas", desc:"Rellenas de dulce de leche o de chocolate.", info:"Box x6 o x12", img:""},
-    {name:"Cookies red velvet", desc:"Con chips de chocolate blanco.", info:"Box x6 o x12", img:""},
-    {name:"Cookies decoradas", desc:"Con diseño a medida para cumpleaños y eventos.", info:"A pedido", img:""},
-    {name:"Box de regalo", desc:"Una selección de cookies lista para regalar.", info:"Consultar", img:""}
+    {name:"Cookies", desc:"Grandes y tiernas: red velvet, chocolate con nueces, pistacho y más.", info:"Consultar sabores y cantidades", img:"img/cookies.jpg"}
   ]
 };
 
